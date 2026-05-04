@@ -1,0 +1,106 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background-color: white;
+  color:#3d3d3a;
+  font-size:18px;
+  line-height:1.5;
+  padding:24px;
+  text-align:center;
+  }
+h1, h2 {
+  font-family: "EB Garamond", serif;
+  letter-spacing: -1px;
+  color: #3d3d3a;
+  }
+
+h1 {
+  font-size: 40px;
+  line-height: 1.1;
+}
+
+h2 {
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+a {
+  text-decoration:none;
+  color:#fe6198;
+  font-size:16px;
+  font-weight:500;
+  transition:0.3s ease;
+}
+
+.container {
+  width: 600px;
+  margin: 0 auto;
+}
+
+.card {
+  background:#ffd7c7;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(254, 97, 152, 0.2);
+  margin:24px;
+}
+
+.img-circle {
+  width: 200px;
+  border-radius: 50%;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 0 20px;
+}
+
+.list-inline i {
+  font-size: 32px;
+}
+
+.list-inline a:hover {
+  color: #ff504d;
+}
+
+.cta {
+  display: inline-block;
+  background-color: #fe6198;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 500;
+  margin-top: 16px;
+}
+
+.cta:hover {
+  background-color: #ff504d;
+}
+
+@media (max-width: 960px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* Pour un écran < 720px, cette classe CSS s'applique */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Pour un écran < 540px, cette classe CSS s'applique */
+  .container {
+    width: 300px;
+  }
+}
